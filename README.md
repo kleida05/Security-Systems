@@ -1,4 +1,4 @@
-# Systems Security
+# Security Systems 
 
 Coursework on applied security, covering cryptography, access control, web attacks, network monitoring, firewalls, and intrusion detection. The projects use C and Bash on Linux.
 
